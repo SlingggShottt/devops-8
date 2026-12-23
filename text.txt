@@ -1,0 +1,6 @@
+kubectl apply -f python-pod.yaml
+kubectl get pods
+kubectl exec -it python-pod -- python --version
+kubectl exec -it python-pod -- python -c "print('hello')"
+kubectl exec -it python-pod -- python
+kubectl delete pods --all
